@@ -3,7 +3,7 @@
 **Excel & Power Query · MySQL · Tableau** | 1 December 2010 – 9 December 2011
 
 Which customers should the retailer contact first? Of 1,449 customers who had not purchased in more than 90 days, **65 accounted for £379,442 in historical revenue**. This project identifies that group for a win-back test and examines when first-time buyers return.
-
+**[View Live Interactive Tableau Dashboards](https://public.tableau.com/views/Ecommerce_Customer_Retention_Analytics/ExecutiveOverview?:showVizHome=no&:device=desktop)**
 [Open the Tableau workbook](05_Tableau/Ecommerce_Customer_Retention_Analytics.twbx) · [Read the project report](07_Documentation/Ecommerce_Customer_Retention.pdf) · [Explore the SQL](04_SQL_Queries/)
 
 ## Executive overview
